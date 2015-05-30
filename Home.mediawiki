@@ -1,3 +1,5 @@
 Welcome to the rabel wiki!
 
-[[Rabel 安装指南]]
+* [[在 Ubuntu 12.04 上配置 Rabel 安装环境]]
+* [[在 RHEL / CentOS 6.2 上配置 Rabel 安装环境]]
+* [[Rabel 安装指南]]
